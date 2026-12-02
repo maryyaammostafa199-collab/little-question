@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>A Little Question 💗</title>
+
+    <style>
+        body {
+            background: #ffe4ec;
+            font-family: Arial;
+            text-align: center;
+            padding-top: 100px;
+            overflow: hidden;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 25px;
+            width: 75%;
+            max-width: 450px;
+            margin: auto;
+            box-shadow: 0 5px 20px #e8b4c5;
+        }
+
+        h1 { color: #e75480; }
+
+        button {
+            padding: 13px 30px;
+            border: none;
+            border-radius: 20px;
+            font-size: 20px;
+            cursor: pointer;
+            margin: 15px;
+        }
+
+        #yes {
+            background: #ff69a6;
+            color: white;
+        }
+
+        #no {
+            background: #aaa;
+            color: white;
+            position: absolute;
+        }
+
+        #message {
+            color: #e75480;
+            font-size: 23px;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h1>Do you love me? 🥹❤️</h1>
+
+        <button id="yes" onclick="love()">YES 💗</button>
+
+        <button id="no" onmouseover="runAway()" onclick="runAway()">
+            NO 💔
+        </button>
+
+        <div id="message"></div>
+    </div>
+
+    <script>
+        function runAway() {
+            let no = document.getElementById("no");
+
+            let x = Math.random() * (window.innerWidth - 100);
+            let y = Math.random() * (window.innerHeight - 60);
+
+            no.style.left = x + "px";
+            no.style.top = y + "px";
+        }
+
+        function love() {
+            document.getElementById("message").innerHTML =
+            "I knew it! I love you too! 😂❤️";
+        }
+    </script>
+
+</body>
+</html>
